@@ -1,0 +1,29 @@
+/**
+ * @name Night Ferry Lights
+ * @author Daff77
+ * @description Amber marks the current track against dark harbor water. The play button takes its seafoam green from the wake.
+ * @version 1.0.0
+ */
+:root {
+  --glass-tint: 0.30;
+  --bg-top: #0b302f;
+  --bg-bottom: #040f17;
+  --bg-glow: rgba(255, 171, 81, 0.19);
+  --wallpaper-opacity: 0.04;
+
+  --accent: #ffbf69;
+  --text: #fff8e8;
+  --muted: #bed6d1;
+  --faint: #93b3b2;
+  --ink: #061c20;
+
+  --surface-bg: rgba(64, 130, 124, 0.18);
+  --surface-border: rgba(162, 236, 216, 0.15);
+  --icon-color: #d2eae0;
+  --icon-hover-bg: rgba(124, 239, 203, 0.15);
+
+  --button-active-bg: #ffbf69;
+  --button-active-color: #241909;
+  --play-bg: #79efd0;
+  --play-color: #062924;
+}
